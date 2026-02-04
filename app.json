@@ -7,6 +7,7 @@
     "icon": "./assets/dynamicoreLogo.jpg",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
+    "scheme": "Dynamicore",
     "splash": {
       "image": "./assets/dynamicoreLogo.jpg",
       "resizeMode": "contain",
@@ -24,6 +25,9 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router"
+    ]
   }
 }

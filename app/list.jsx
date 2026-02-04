@@ -29,8 +29,12 @@ const ListScreen = () => {
 
   const renderItem = ({ item, index }) => (
     <View style={styles.listItem}>
-      <Text style={styles.listIndex}>{index + 1}.</Text>
-      <Text style={styles.listText}>{item}</Text>
+      <Text style={styles.listIndex}>
+        {index + 1}.
+      </Text>
+      <Text style={styles.listText}>
+        {item}
+      </Text>
     </View>
   );
 
@@ -41,7 +45,9 @@ const ListScreen = () => {
         style={{ width: "100%", alignItems: "center" }}
       >
         <View style={styles.card}>
-          <Text style={styles.heading}>Lista de elementos</Text>
+          <Text style={styles.heading}>
+            Lista de elementos
+          </Text>
 
           <View style={styles.formRow}>
             <TextInput
@@ -53,8 +59,12 @@ const ListScreen = () => {
               returnKeyType="done"
               onSubmitEditing={addItem}
             />
-            <Pressable style={styles.addButton} onPress={addItem}>
-              <Text style={styles.addButtonText}>Agregar</Text>
+            <Pressable
+              style={styles.addButton}
+              onPress={addItem}>
+              <Text style={styles.addButtonText}>
+                Agregar
+              </Text>
             </Pressable>
           </View>
 
@@ -67,7 +77,9 @@ const ListScreen = () => {
           />
 
           <View style={styles.footer}>
-            <Link href="/" style={styles.backLink}>
+            <Link
+              href="/"
+              style={styles.backLink}>
               ← Volver
             </Link>
           </View>
@@ -78,7 +90,12 @@ const ListScreen = () => {
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, alignItems: "center", justifyContent: "center", padding: 20 },
+  container: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    padding: 20
+  },
   card: {
     width: "100%",
     maxWidth: 520,
@@ -91,8 +108,19 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: Colors.border,
   },
-  heading: { fontSize: 20, fontWeight: "700", marginBottom: 12, textAlign: "center", color: Colors.text },
-  formRow: { flexDirection: "row", gap: 8, marginBottom: 12, alignItems: "center" },
+  heading: {
+    fontSize: 20,
+    fontWeight: "700",
+    marginBottom: 12,
+    textAlign: "center",
+    color: Colors.text
+  },
+  formRow: {
+    flexDirection: "row",
+    gap: 8,
+    marginBottom: 12,
+    alignItems: "center"
+  },
   input: {
     flex: 1,
     borderWidth: 1,
@@ -109,13 +137,40 @@ const styles = StyleSheet.create({
     backgroundColor: Colors.primary,
     borderRadius: 10,
   },
-  addButtonText: { color: "#fff", fontWeight: "600" },
-  listItem: { flexDirection: "row", alignItems: "center", paddingVertical: 10, borderBottomWidth: 1, borderBottomColor: "#f1f5f9" },
-  listIndex: { width: 28, color: Colors.muted, fontWeight: "600" },
-  listText: { flex: 1, color: Colors.text },
-  empty: { textAlign: "center", color: Colors.muted, paddingVertical: 16 },
-  footer: { marginTop: 10, alignItems: "flex-start" },
-  backLink: { color: Colors.text, paddingVertical: 6, paddingHorizontal: 8 },
+  addButtonText: {
+    color: "#fff",
+    fontWeight: "600"
+  },
+  listItem: {
+    flexDirection: "row",
+    alignItems: "center",
+    paddingVertical: 10,
+    borderBottomWidth: 1,
+    borderBottomColor: "#f1f5f9"
+  },
+  listIndex: {
+    width: 28,
+    color: Colors.muted,
+    fontWeight: "600"
+  },
+  listText: {
+    flex: 1,
+    color: Colors.text
+  },
+  empty: {
+    textAlign: "center",
+    color: Colors.muted,
+    paddingVertical: 16
+  },
+  footer: {
+    marginTop: 10,
+    alignItems: "flex-start"
+  },
+  backLink: {
+    color: Colors.text,
+    paddingVertical: 6,
+    paddingHorizontal: 8
+  },
 });
 
 export default ListScreen;
