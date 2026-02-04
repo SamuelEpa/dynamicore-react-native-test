@@ -1,14 +1,14 @@
 {
   "expo": {
-    "name": "React-Native-practice",
-    "slug": "React-Native-practice",
+    "name": "Dynamicore",
+    "slug": "Dynamicore",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./assets/dynamicoreLogo.jpg",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/dynamicoreLogo.jpg",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
