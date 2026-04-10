@@ -49,24 +49,3 @@
 
 
 Listo eso es todo .
-
-
-
-## Nota Importante 
-
-En la seccion del mapa me encontre con un problema y es que no se necesita una Api Key para obtener las coordenadas del usuario , pero si se necesita una api key para que Google me envie las imagenes del mapa en Android (Creo que en iOS esto no falla).
-Cuando vamos al mapa con la ubicacion activa , cuando se encuentran nuestras coordenadas el mapase muestra asi :
-
-![Vista del mapa con las coordenadas](assets/Untitled.jpeg)
-
-Sin embargo la app si esta obteniendo la ubicacion del usuario ya que como se ve en la siguiente captura, el console.log("posición obtenida:", pos); en el codigo esta dando en la terminal las coordenadas exactas : "latitude": 20.3709365, "longitude": -76.6465794
-
-![Vista del codigo y las coordenadas que se obtuvieron](assets/screen.png)
-
-
-Luego si en Google Maps ponemos esas mismas coordenadas vemos la ubicacion exacta :
-
-![Vista de Google Maps](assets/googleMaps.png)
-
-Asi que la app funciona sin problema , el problema del mapa gris es porque no tengo una api key y pues para el objetivo de esta prueba me parecio que no hacia falta que tambien me creara una api key , ya para no hacer el proceso mas largo.
-
